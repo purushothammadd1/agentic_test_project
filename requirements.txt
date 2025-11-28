@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+langchain==1.1.0
+langchain-openai==1.1.0
+langchain-core==1.1.0
+tiktoken
